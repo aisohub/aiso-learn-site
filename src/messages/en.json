@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "siteName": "AISO Learn",
+    "tagline": "From AI-curious to AI-capable.",
+    "description": "Role-specific AI training for EU teams. Audit-ready for the AI Act. Delivered in weeks, not quarters.",
+    "groupBadge": "Part of AISO Group",
+    "placeholder": "Content in progress."
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "scorecard": "Scorecard",
+    "resources": "Resources",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Take the Scorecard"
+  },
+  "footer": {
+    "groupBadge": "Part of AISO Group",
+    "siblings": "Our sibling brands",
+    "hub": "AISO Hub",
+    "dev": "AISO Dev",
+    "buzz": "AISO Buzz",
+    "legal": "Legal",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "imprint": "Imprint",
+    "cookies": "Cookies"
+  },
+  "home": {
+    "h1": "From AI-curious to AI-capable.",
+    "sub": "Role-specific AI training for EU teams. Audit-ready for the AI Act. Delivered in weeks, not quarters."
+  },
+  "pages": {
+    "services": { "h1": "Three ways to train your team. One outcome." },
+    "teamEngagement": { "h1": "A day of training. A team that actually uses AI." },
+    "publicCohorts": { "h1": "Join the next cohort." },
+    "enterprise": { "h1": "Multi-role AI literacy. At company scale." },
+    "compare": { "h1": "Cohort, team, or enterprise — how to choose." },
+    "scorecard": { "h1": "AI Act Readiness Scorecard." },
+    "scorecardResult": { "h1": "Your score." },
+    "about": { "h1": "Teachers, not consultants." },
+    "resources": { "h1": "Resources for the AI Act era." },
+    "aiAct": { "h1": "The EU AI Act — plain English, for SMBs." },
+    "article4": { "h1": "Article 4 of the EU AI Act, in plain English." },
+    "plainEnglish": { "h1": "The EU AI Act, explained." },
+    "checklist": { "h1": "The AI Act Compliance Checklist + Template Pack." },
+    "curriculum": { "h1": "Role-specific AI literacy syllabus — yours to adapt." },
+    "blog": { "h1": "Blog." },
+    "blogPost": { "h1": "Blog post." },
+    "caseStudies": { "h1": "Case studies." },
+    "caseStudy": { "h1": "Case study." },
+    "pricing": { "h1": "Honest pricing." },
+    "contact": { "h1": "Book a 15-minute call." },
+    "privacy": { "h1": "Privacy Policy" },
+    "terms": { "h1": "Terms of Service" },
+    "imprint": { "h1": "Imprint" },
+    "cookies": { "h1": "Cookie Policy" }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "siteName": "AISO Learn",
+    "tagline": "De curieux à compétent en IA.",
+    "description": "Formation IA par métier pour les équipes en Europe. Prêt pour l'audit au titre de l'AI Act. Livré en semaines, pas en trimestres.",
+    "groupBadge": "Membre d'AISO Group",
+    "placeholder": "Contenu en préparation."
+  },
+  "nav": {
+    "home": "Accueil",
+    "services": "Services",
+    "scorecard": "Évaluation",
+    "resources": "Ressources",
+    "about": "À propos",
+    "contact": "Contact",
+    "cta": "Faire l'évaluation"
+  },
+  "footer": {
+    "groupBadge": "Membre d'AISO Group",
+    "siblings": "Marques sœurs",
+    "hub": "AISO Hub",
+    "dev": "AISO Dev",
+    "buzz": "AISO Buzz",
+    "legal": "Mentions",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "imprint": "Mentions légales",
+    "cookies": "Cookies"
+  },
+  "home": {
+    "h1": "De curieux à compétent en IA.",
+    "sub": "Formation IA par métier pour les équipes en Europe. Prêt pour l'audit au titre de l'AI Act. Livré en semaines, pas en trimestres."
+  },
+  "pages": {
+    "services": { "h1": "Trois manières de former votre équipe. Un résultat." },
+    "teamEngagement": { "h1": "Un jour de formation. Une équipe qui utilise vraiment l'IA." },
+    "publicCohorts": { "h1": "Rejoignez la prochaine session." },
+    "enterprise": { "h1": "Littératie IA multi-métiers. À l'échelle de l'entreprise." },
+    "compare": { "h1": "Session, équipe ou entreprise — comment choisir." },
+    "scorecard": { "h1": "Évaluation de préparation à l'AI Act." },
+    "scorecardResult": { "h1": "Votre score." },
+    "about": { "h1": "Enseignants, pas consultants." },
+    "resources": { "h1": "Ressources pour l'ère de l'AI Act." },
+    "aiAct": { "h1": "L'AI Act européen — en langage clair, pour les PME." },
+    "article4": { "h1": "L'Article 4 de l'AI Act, en langage clair." },
+    "plainEnglish": { "h1": "L'AI Act européen, expliqué." },
+    "checklist": { "h1": "Checklist de conformité AI Act + Pack de modèles." },
+    "curriculum": { "h1": "Programme de littératie IA par métier — à adapter." },
+    "blog": { "h1": "Blog." },
+    "blogPost": { "h1": "Article." },
+    "caseStudies": { "h1": "Études de cas." },
+    "caseStudy": { "h1": "Étude de cas." },
+    "pricing": { "h1": "Des prix honnêtes." },
+    "contact": { "h1": "Réservez un appel de 15 minutes." },
+    "privacy": { "h1": "Politique de confidentialité" },
+    "terms": { "h1": "Conditions d'utilisation" },
+    "imprint": { "h1": "Mentions légales" },
+    "cookies": { "h1": "Politique des cookies" }
+  }
+}

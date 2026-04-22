@@ -1,0 +1,41 @@
+# AISO Learn
+
+> Role-specific AI training for EU teams. Audit-ready for the AI Act.
+> Delivered in weeks, not quarters. Part of AISO Group.
+
+AISO Learn is the training brand of AISO Group. We help European SMBs
+prepare their teams for the EU AI Act — specifically Article 4 AI
+literacy obligations — through role-specific workshops, public cohorts,
+and enterprise programs. Teacher voice: patient, plain-spoken, honest.
+
+## Offer
+
+- Team Engagement (private, 1–2 day, up to ~15 people) — €4,900–7,900
+- Public Cohorts (live virtual, per-seat) — €590–790
+- Enterprise Program (ongoing, 100+ headcount) — from €19,900
+- AI Act Readiness Scorecard (free, 10 questions, 4 minutes)
+
+## Languages
+
+English, Portuguese, French.
+
+## Core resources
+
+- /en/scorecard — AI Act Readiness Scorecard
+- /en/resources/ai-act/article-4-ai-literacy — Article 4 pillar (cornerstone)
+- /en/resources/ai-act — EU AI Act hub
+- /en/resources/checklist — 40-point compliance checklist
+- /en/resources/curriculum-templates — role-specific syllabi
+- /en/services — service ladder
+- /en/pricing — fixed pricing
+- /en/contact — discovery call
+
+## Portfolio
+
+AISO Learn is part of AISO Group alongside AISO Hub, AISO Dev,
+and AISO Buzz. Sibling brands share a navy #0A1628 base; Learn's
+accent is violet #8B5CF6.
+
+## Contact
+
+https://aiso-learn.com/en/contact

@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "siteName": "AISO Learn",
+    "tagline": "De curioso sobre IA a capaz em IA.",
+    "description": "Formação em IA específica por função para equipas na UE. Preparada para auditoria ao abrigo do AI Act. Entregue em semanas, não em trimestres.",
+    "groupBadge": "Parte do AISO Group",
+    "placeholder": "Conteúdo em preparação."
+  },
+  "nav": {
+    "home": "Início",
+    "services": "Serviços",
+    "scorecard": "Avaliação",
+    "resources": "Recursos",
+    "about": "Sobre",
+    "contact": "Contacto",
+    "cta": "Fazer a Avaliação"
+  },
+  "footer": {
+    "groupBadge": "Parte do AISO Group",
+    "siblings": "Marcas irmãs",
+    "hub": "AISO Hub",
+    "dev": "AISO Dev",
+    "buzz": "AISO Buzz",
+    "legal": "Legal",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "imprint": "Ficha Técnica",
+    "cookies": "Cookies"
+  },
+  "home": {
+    "h1": "De curioso sobre IA a capaz em IA.",
+    "sub": "Formação em IA específica por função para equipas na UE. Preparada para auditoria ao abrigo do AI Act. Entregue em semanas, não em trimestres."
+  },
+  "pages": {
+    "services": { "h1": "Três formas de formar a sua equipa. Um resultado." },
+    "teamEngagement": { "h1": "Um dia de formação. Uma equipa que usa IA a sério." },
+    "publicCohorts": { "h1": "Junte-se à próxima turma." },
+    "enterprise": { "h1": "Literacia em IA multifuncional. À escala da empresa." },
+    "compare": { "h1": "Turma, equipa ou empresa — como escolher." },
+    "scorecard": { "h1": "Avaliação de Prontidão para o AI Act." },
+    "scorecardResult": { "h1": "A sua pontuação." },
+    "about": { "h1": "Professores, não consultores." },
+    "resources": { "h1": "Recursos para a era do AI Act." },
+    "aiAct": { "h1": "O AI Act da UE — em linguagem simples, para PMEs." },
+    "article4": { "h1": "Artigo 4.º do AI Act, em linguagem simples." },
+    "plainEnglish": { "h1": "O AI Act da UE, explicado." },
+    "checklist": { "h1": "Checklist de Conformidade do AI Act + Pack de Modelos." },
+    "curriculum": { "h1": "Currículo de literacia em IA por função — para adaptar." },
+    "blog": { "h1": "Blog." },
+    "blogPost": { "h1": "Artigo." },
+    "caseStudies": { "h1": "Estudos de caso." },
+    "caseStudy": { "h1": "Estudo de caso." },
+    "pricing": { "h1": "Preços honestos." },
+    "contact": { "h1": "Marque uma chamada de 15 minutos." },
+    "privacy": { "h1": "Política de Privacidade" },
+    "terms": { "h1": "Termos de Serviço" },
+    "imprint": { "h1": "Ficha Técnica" },
+    "cookies": { "h1": "Política de Cookies" }
+  }
+}
